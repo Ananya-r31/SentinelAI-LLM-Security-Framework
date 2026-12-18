@@ -1,0 +1,25 @@
+SENTINELAI QUICK START (WINDOWS)
+
+1. Extract the ZIP.
+2. Open the extracted SentinelAI folder in VS Code.
+3. Open Terminal > New Terminal (PowerShell).
+4. Run these commands one by one:
+
+py -3 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+streamlit run app.py
+
+5. Open http://localhost:8501 if it does not open automatically.
+6. In the sidebar, choose Vulnerable demo and click Run security assessment.
+7. Repeat with Secure demo and compare the metrics.
+
+If activation is blocked:
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+.\.venv\Scripts\Activate.ps1
+
+Run tests:
+python -m pytest -q
+
+No API key is needed for the demo targets.
